@@ -8,7 +8,7 @@ purpose Discord bot. All of the data stored here is standard across any Discord 
 Here is what we store:
 
 * Your Discord user ID
-* Any Discord server ID the bot is connected to
+* Any Discord server ID the bot has ever been connected to.
 * How many servers the bot is in
 * What admin actions you have made with Kaguya (kicking, banning, muting, shadowbanning)
     * This includes the User ID of the moderator and the user who was actioned
