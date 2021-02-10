@@ -4,6 +4,7 @@ By using the Kaguya bot, you agree to let us collect the following information i
 
 Kaguya collects data about it's users and servers in order to function properly as a general 
 purpose Discord bot. All of the data stored here is standard across any Discord bot with a database. 
+
 Here is what we store:
 
 * Your Discord user ID
