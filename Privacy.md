@@ -35,4 +35,4 @@ What we do NOT store:
 * Your server name(s)
 
 Kaguya adheres to all API policies respecting user data and privacy. You can read about that [here](https://discord.com/developers/docs/policy). 
-If you wish to delete your data, please contact `thekaguyabot@gmail.com` and write your UserID in the email and request a deletion / blacklist. You can also do this yourself through the (upcoming) self-deletion / blacklist feature. Blacklisted users will not have their data stored.
+If you wish to delete your data, please contact `thekaguyabot@gmail.com` and write your User ID in the email and request a deletion / blacklist. You can also do this yourself through the (upcoming) self-deletion / blacklist feature. Blacklisted users will not have their data stored.
