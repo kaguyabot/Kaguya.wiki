@@ -12,4 +12,5 @@
     * $role -deleteunused
     * $role -deleteall
     * $weekly - Major bonus points and EXP redemption available every 7 days.
+* NSFW Access (global, must be permitted by server administration)
 * Access to any new premium features that come over the course of development. Any new features will be posted here!
