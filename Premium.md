@@ -1,5 +1,7 @@
 ## Kaguya Premium Benefits (As of 2/11/2021)
 
+### Price: $2.99/month
+
 * 25,000 points / every 30 days purchased granted immediately.
 * $profile badge (global)
 * $fish game cost reduced by 33% (global)
