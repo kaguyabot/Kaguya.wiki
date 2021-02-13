@@ -1,4 +1,7 @@
 ## Changelog, beginning from V4.0
+Version 4.0.2
++ Fixed various bugs relating to the antiraid service and antiraid commands.
+
 Version 4.0.1
 + Fixed bug with $log - it would be completely empty instead of showing what logtypes were available, if none were set
 + Fixed issue with `$nsfw -toggle` not having a description
