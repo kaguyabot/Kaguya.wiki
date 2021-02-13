@@ -1,4 +1,8 @@
 ## Changelog, beginning from V4.0
+Version 4.1
++ Changed all occurrences of "points" to "coins"
++ Added `$leaderboard` - shows point, fish, and exp leaderboards
+
 Version 4.0.2
 + Fixed various bugs relating to the antiraid service and antiraid commands.
 
