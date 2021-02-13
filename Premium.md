@@ -1,6 +1,7 @@
 ## Kaguya Premium Benefits (As of 2/11/2021)
 
 ### Price: $2.99/month
+### Purchase: <https://sellix.io/product/6025a1bfaf5b6>
 
 * 25,000 points / every 30 days purchased granted immediately.
 * $profile badge (global)
