@@ -22,7 +22,7 @@ __User-facing changes:__
 * $help command and documentation features are all-new -- much more detail is provided in the documentation portion than before, making it easier to learn Kaguya.
 * $fish no longer requires you to sell your fish after catching them. They are immediately sold.
 * (temporarily, I may revert this!!) -> Songs played via $play and $search are no longer limited to 10 minutes for non-premium users.
-* Kaguya premium will have its price reduced to $3.49 / month (was $4.99). (Store update coming soon).
+* Kaguya premium will have its price reduced to $2.99 / month (was $4.99). (Store update coming soon).
 * Anti-raid is much better than ever before. Anti-raid has no delay on trigger and the issue with some users not being banned due to not being included in the exact timing window has been resolved.
     * For example: Say you have anti-raid configured to ban all users who join within 20 seconds of each other if there are 5 or more users joining.
     * Previously, if 4 users joined within 20 seconds and another 4 users joined on the 21st second, nobody would be banned.
