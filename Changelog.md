@@ -1,4 +1,8 @@
 ## Changelog, beginning from V4.0
+Version 4.2.1
++ Premium role handler now checks for expired premium subscribers
++ Top.gg stats updater fix
+
 Version 4.2
 
 + Fixed leaderboard bugs.
