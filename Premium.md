@@ -5,6 +5,7 @@
 
 * 25,000 points / every 30 days purchased granted immediately.
 * $profile badge (global)
+* Premium role in Kaguya Support
 * $fish game cost reduced by 33% (global)
 * $fish game cooldown reduced by 66% (global)
 * Access to all Premium commands (more to come!) (server specific)
