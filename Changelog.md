@@ -1,4 +1,16 @@
 ## Changelog, beginning from V4.0
+Version 4.2
+
++ Fixed leaderboard bugs.
++ Added -serverexp, -coins tags to leaderboard
++ Improved design of each leaderboard
++ Ensured accuracy of automated word filtering
++ Implemented reminder service
++ Those who upvote are now properly reminded when they are eligible to vote again
++ Implemented top.gg automated stats updater
++ Implemented automated un-doing of temporary admin actions (such as temp-mutes, temp-bans)
++ Implemented automated role handler for premium users in the Kaguya Support discord
+
 Version 4.1
 + Changed all occurrences of "points" to "coins"
 + Added `$leaderboard` - shows point, fish, and exp leaderboards
