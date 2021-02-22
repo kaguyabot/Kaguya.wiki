@@ -1,4 +1,17 @@
 ## Changelog, beginning from V4.0
+Version 4.3
++ Fixed an issue with the exp formula where users with 64 exp would not be level 1 (this was the intended behavior and has now been fixed). User levels are now off by about 0.1, not anything noticeable.
++ Fixed a bug where some music embeds would not be automatically deleted after being sent.
++ New command: `$loop` - allows users to repeat songs immediately after the currently playing song.
++ New command: `$shuffle` - Allows anyone to shuffle the queue at any time.
++ Fixed a bug where the music player would error out after being force disconnected from a voice channel and being re-added back in.
++ Fixed a bug where the music player would error out if it was actively playing and was kicked from a Discord server simultaneously, then readded back into the same server without the bot being restarted.
++ Implemented greeting service. `greeting -setmsg`, `greeting -setchannel`, `greeting -clearmsg`, `greeting -toggle`, and `greeting -view`
++ Fixed lots of bugs related to the `$textchannel` commands.
++ Fixed a bug where the "Percent to next level" calculation was incorrect in `$profile` and other parts of the program that use this stat.
++ The calculation of a user's global experience rank has been made significantly faster.
++ Added additional information to most `$role` commands relevant to the Discord error "403: Forbidden".
+
 Version 4.2.1
 + Premium role handler now checks for expired premium subscribers
 + Top.gg stats updater fix
