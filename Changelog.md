@@ -1,4 +1,8 @@
 ## Changelog, beginning from V4.0
+
+Version 4.4.1
++ Added the `$togglelevels` command. This command allows server administrators to disable or re-enable all level notifications in the server.
+
 Version 4.4
 + Fixed bug with `$log -reset` not working
 + Fixed extra emojis appearing in some embeds
