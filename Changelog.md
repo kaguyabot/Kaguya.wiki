@@ -5,6 +5,7 @@ Version 4.4
 + Fixed bug with upvote rewards not being delivered to users
 + Added `$stats` and `$stats -u`
 + Fixed issue with level up notifications being delivered less often than they should
++ Server Exp level up notifications are now live. (Option to disable coming soon)
 
 Version 4.3
 + Fixed an issue with the exp formula where users with 64 exp would not be level 1 (this was the intended behavior and has now been fixed). User levels are now off by about 0.1, not anything noticeable.
