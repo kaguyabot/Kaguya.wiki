@@ -18,4 +18,5 @@
 * Increased logging benefits
     * View exact message contents of those who have deleted, updated, or filtered messages.
     * ![](https://i.imgur.com/RtN5V4x.png)
+* Up to 5 auto roles (up to 1 without premium)
 * Access to any new premium features that come over the course of development. Any new features will be posted here!
