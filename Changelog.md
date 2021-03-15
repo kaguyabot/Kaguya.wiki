@@ -1,5 +1,20 @@
 ## Changelog, beginning from V4.0
 
+Version 4.5
++ $notifs - Robust configuration of level commands in servers
++ Removed some excess emojis in command responses
++ `$clear @user` is now valid
++ Fixed a bug with `$prefix` not saving the new value
++ `$clear` without a number parameter is now valid
++ `$leaderboard` no longer shows users that have no mutual servers with the bot
++ Fixed bugs related to `$help` - if you deleted the $help response message, errors would sometimes be thrown
++ Fixed a bug with the `$vote` cooldown counting in the wrong direction
++ Added bot uptime to `$stats`
++ `$poll` module added
++ `$autorole` module added
++ `$inrole` module added
++ Server logs now tag users instead of writing out the ID and the name as separate text fields
+
 Version 4.4.1
 + Added the `$togglelevels` command. This command allows server administrators to disable or re-enable all level notifications in the server.
 
