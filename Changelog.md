@@ -1,5 +1,12 @@
 ## Changelog, beginning from V4.0
 
+Version 4.5.2
++ Embeds return to all logs. No more pings!
++ Fixed a bug with the voice state logger where duplicate logs would be sent if users muted/deafened/unmuted/undeafened inside of a voice channel.
+
+Version 4.5.1
++ Added a description to $notifs
+
 Version 4.5
 + $notifs - Robust configuration of level commands in servers
 + Removed some excess emojis in command responses
